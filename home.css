@@ -1,0 +1,200 @@
+/* bg image*/
+body {
+    position: relative;
+    width:100%;
+    height: 100vh;
+    background-image: url(https://blog.tripcetera.com/id/wp-content/uploads/2020/10/pulau-padar.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    filter: brightness(85%);
+    overflow: hidden;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+/* overlay content */
+.overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #fff;
+    animation: fadeIn 2s ease-in-out;
+}
+.overlay h1{
+    font-size: 3.5em;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 6px rgba (0,0,0,0.6);
+}
+.overlay p {
+    font-size: 1.3em;
+    margin-bottom: 21px;
+}
+/* tombool explor now */
+.btn {
+    display: inline-block;
+    background: rgba(255,255,255,0.2);
+    font-weight: 500;
+    border-radius: 30px;
+    text-decoration: none;
+    backdrop-filter: blur(5px);
+    border: 1px solid #fff;
+    padding: 12px 30px;
+    color: #fff;
+}
+.btn:hover{
+    background: rgba(255,255,255,0.4);
+    transform: scale(1.05);
+}
+
+/* animasinya dibuat lembut */
+@keyframes fadeIN {
+    dari {opacity: 0; transform: translate(-50%, -55%);}
+    menjadi {opacity: 1; transform: translate(-50%, -50%);}
+}
+
+/* navbar */
+.navbar {
+    position: absolute;
+    top: 0;
+    z-index: 10;
+    width: 100%;
+    backdrop-filter: blur(6px);
+    display: flex;
+    justify-content: space-between;
+    background: rgba(0,0,0,0.3);
+    padding: 1.5rem 5%;
+    align-items: center;
+}
+
+.logo {
+    color: #fff;
+    font-size: 2rem;
+    font-weight: bold;
+}
+.logo span{
+    color: #ffa500; /*warna oren supaya cerahh*/
+}
+
+.nav-links {
+    gap: 2rem; /*jarak antar menunya*/
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li a {
+    transition: all 0.3s ease;
+    font-size: 1.2rem;
+    font-weight: 500;
+    text-decoration: none;
+    color: #fff;
+}
+
+.nav-links li a:hover {
+    text-shadow: 0 0 10 px rgba(255,165,0,0.7);
+    color: #ffa500;
+}
+
+/* Menu icon (☰) */
+.menu-icon {
+  display: none;
+  font-size: 24px;
+  color: white;
+  cursor: pointer;
+}
+
+
+
+/* dropdown menu */
+.dropdown-content {
+    display: none; /*disembunyiin dlu*/
+    position: absolute; /*supaya ada di bawah menu*/
+    background-color: rgba(0,0,0,0.7);
+    top: 35px;
+    left: 0;
+    padding: 10px 0;
+    border-radius: 6px;
+    z-index: 5;
+    min-width: 180px;
+    animation: fadeIn 0.3s ease-in-out
+}
+
+/* teks di dlm dropdownnya */
+.dropdown-content li {
+    display: block;
+    padding: 5px 20px;
+}
+/* warnain teks dd */
+.dropdown-content li a {
+    display: block;
+    color: white;
+}
+/* efek hover di dd */
+.dropdown-content li a:hover {
+    background-color: rgba(255,255,2555,0.1);
+}
+/* pas kursor diarahin ke menu awal, ditampilin dropdownya */
+.dropdown:hover .dropdown-content{
+    display: block;
+}
+/* animasinya halus */
+@keyframes fadeIn {
+    dari {
+        transform: translateY(-10px);
+        opacity: 0;
+    }
+    jadi {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* BAGIAN HEADER */
+.hero {
+    overflow: hidden;
+    position: relative;
+    height: 100vh;
+}
+.hero-image {
+    height: 100%;
+    width: 100%;
+    filter: brightness(70%);
+    object-fit: cover; /*supaya gambarnya sesuai tnpa distorsi*/
+}
+.hero-text {
+    position: absolute;
+    text-align: center;
+    top: 50%;
+    left: 50%;
+    color: white;
+    transform: translate(-50%, -50%);
+}
+.hero-text h1 {
+    margin-bottom: 15px;
+    font-size: 48px;
+}
+.hero-text p {
+    font-size: 19px;
+}
+.btn {
+    border: 2px solid white;
+    border-radius: 30px;
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 25px;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+/* efek hover di tombol */
+.btn:hover {
+    color: #c4e8f1;
+    background-color: white;
+}

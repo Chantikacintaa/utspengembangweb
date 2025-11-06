@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif;   
+}
+
+body {
+    background: linear-gradient(to bottom, #dbe9f9, #b9bee7);
+    color: #333;
+    line-height: 1.6;
+    padding-top: 100px ;
+}
+
+/* navbar */
+.navbar{
+    z-index: 100;
+    padding: 15px 60px;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    backdrop-filter: blur (10px);
+    background: rgba(0,0,0,0.3);
+    width: 100%;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
+.navbar .logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+.navbar .logo span{
+    color: orange;
+}
+.navbar .nav-links {
+    gap: 20px;
+    list-style: none;
+    display: flex;
+}
+.navbar .nav-links li a:hover,
+.navbar .nav-links li a.active {
+    color: orange;
+}
+
+/* regis ter section*/
+.register-section {
+    margin: 120px auto 50px;
+    max-width: 700px;
+    text-align: center;
+    padding: 40px;
+    background: rgba(255,255,255,0.8);
+    border-radius: 25px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    backdrop-filter: blur(6px);
+    display: flex;               /* tambahin ini */
+    flex-direction: column;      /* biar vertikal */
+    align-items: center;         /* ini yang bener2 ngatur ke tengah */
+    justify-content: center;
+
+}
+
+.register-section h1{
+    font-size: 2.2rem;
+    color: #333;
+    margin-bottom: 10px;
+    width: 100%;
+    text-align: center;
+}
+.register-section p{
+    font-size: 1.05rem;
+    color: #b9bee7;
+    margin-bottom: 30px;
+    width: 100%;
+    text-align: center;
+}
+/* form */
+.register-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    text-align: center;
+}
+.form-grorup label {
+    font-weight: bold;
+    color: #444;
+    margin-bottom: 5px;
+    display: block;
+}
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 10px 14px;
+    border-radius: 12px;
+    border: 2px solid transparent;
+    background: linear-gradient(white, white) padding-box,
+                linear-gradient(135deg, #f6d365, #fda085) border-box;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: transparent;
+    box-shadow: 0 0 8px rgba(255, 165, 0, 0.6);
+}
+
+/* button */
+.btn-submit {
+    padding: 12px;
+    font-size: 1rem;
+    background: linear-gradient(135deg, #f6d365, #fda085);
+    border: none;
+    color: white;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+.btn-submit:hover {
+    transform: translateY(-3px);
+    background: linear-gradient(135deg, #fda085, #f6d365);
+}
+
+footer {
+    text-align: center;
+    color: aliceblue;
+    font-size: 0.9rem;
+    background-color: #888484;
+    padding: 20px;
+    margin-top: 50px;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.05);
+}
